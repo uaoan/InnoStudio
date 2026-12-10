@@ -158,6 +158,7 @@ const ICONS = {
   monitor: '<rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/>',
   clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.6 0l3-3a4 4 0 0 0-5.6-5.6l-1.5 1.5"/><path d="M14 10a4 4 0 0 0-5.6 0l-3 3a4 4 0 0 0 5.6 5.6l1.5-1.5"/>',
+  github: '<path d="M9.5 20.5c-3.4 1-3.4-1.7-4.8-2M15 21v-3.2a2.8 2.8 0 0 0-.8-2.2c2.6-.3 5.3-1.3 5.3-5.9a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.3 3 5.3 3.3 5.3 3.3a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 3.9 9.7c0 4.6 2.7 5.6 5.3 5.9a2.8 2.8 0 0 0-.8 2.2V21"/>',
   eye: '<path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.6"/>',
   lock: '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/>',
   key: '<circle cx="8" cy="15.5" r="4"/><path d="M11 12.5l8-8M16 4.5l3 3M14 6.5l2.5 2.5"/>',
@@ -325,6 +326,13 @@ function gradientFor(name) {
 }
 
 async function copyText(text) {
+  // 优先交给宿主写入剪贴板：WebView2 里 navigator.clipboard 常因缺少用户手势而失败。
+  try {
+    if (window.chrome && window.chrome.webview && typeof bridge !== 'undefined') {
+      await bridge.call('clip.setText', { text });
+      return true;
+    }
+  } catch { /* 继续尝试浏览器方案 */ }
   try {
     await navigator.clipboard.writeText(text);
     return true;

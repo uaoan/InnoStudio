@@ -73,6 +73,8 @@ async function boot() {
     applyFontSize();
     finishSplash();
     console.log('[InnoStudio] ready');
+    // 启动后静默检查一次远程更新；有新版才弹窗。
+    setTimeout(() => { checkUpdate(false); }, 1200);
   } catch (e) {
     console.error(e);
     finishSplash();

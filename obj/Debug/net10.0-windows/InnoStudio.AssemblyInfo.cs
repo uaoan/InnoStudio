@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("可视化编辑与编译 Inno Setup 安装脚本的中文工具")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1aab4da442e0ee5d04955b3b0683faf568e1c2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("InnoStudio 安装包工作室")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InnoStudio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

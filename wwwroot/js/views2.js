@@ -463,10 +463,12 @@ V.settings = (page) => {
       h('div', { class: 'about-logo' }, h('img', { src: 'assets/brand256.png', alt: '' })),
       h('div', { class: 'about-info grow' },
         h('b', {}, 'InnoStudio 安装包工作室'),
-        h('p', {}, '版本 1.0.0 · 内置 Inno Setup ' + version + ' · 简体中文'),
+        h('p', {}, '版本 ' + ((state.info && state.info.version) || '1.0.0') + ' · 内置 Inno Setup ' + version + ' · 简体中文'),
         h('p', {}, '全部界面由 HTML / CSS / JavaScript 构建，菜单、弹窗、下拉均为自定义实现。')
       ),
       h('div', { class: 'col', style: { gap: '6px' } },
+        h('button', { class: 'btn primary sm', onclick: () => openExternal(PROJECT_REPO_URL) }, icon('github', 12), '开源项目'),
+        h('button', { class: 'btn soft sm', onclick: () => checkUpdate(true) }, icon('refresh', 12), '检查更新'),
         h('button', { class: 'btn soft sm', onclick: () => bridge.call('shell.openUrl', { url: 'https://jrsoftware.org/ishelp/' }) }, icon('external', 12), 'Inno Setup 文档'),
         h('button', { class: 'btn ghost sm', onclick: () => showAbout() }, icon('info', 12), '关于')
       )
@@ -506,14 +508,18 @@ function showAbout() {
       h('div', { class: 'about-info' }, h('b', {}, 'InnoStudio 安装包工作室'), h('p', {}, '把 Inno Setup 的全部能力，装进一个漂亮的界面。'))
     ),
     h('div', { class: 'kv-table' },
-      h('div', { class: 'kv-line' }, h('span', {}, '版本'), h('span', {}, '1.0.0')),
+      h('div', { class: 'kv-line' }, h('span', {}, '版本'), h('span', {}, (state.info && state.info.version) || '1.0.0')),
       h('div', { class: 'kv-line' }, h('span', {}, '界面'), h('span', {}, 'HTML + CSS + JavaScript（WebView2）')),
       h('div', { class: 'kv-line' }, h('span', {}, '编译器'), h('span', {}, 'Inno Setup ' + ((state.info && state.info.compilerVersion) || '6.7.4'))),
-      h('div', { class: 'kv-line' }, h('span', {}, '语言'), h('span', {}, '简体中文（内置完整语言包）'))
+      h('div', { class: 'kv-line' }, h('span', {}, '语言'), h('span', {}, '简体中文（内置完整语言包）')),
+      h('div', { class: 'kv-line' }, h('span', {}, '开源地址'),
+        h('span', {}, h('a', { class: 'update-link', href: 'javascript:void(0)', onclick: (e) => { e.preventDefault(); openExternal(PROJECT_REPO_URL); } }, 'github.com/uaoan/InnoStudio')))
     ),
     h('div', { class: 'note' }, icon('sparkles', 15), h('span', {}, 'Inno Setup 由 Jordan Russell 与 Martijn Laan 开发，本项目提供可视化编辑与编译外壳。'))
   );
-  const footer = h('div', { class: 'row', style: { width: '100%', justifyContent: 'flex-end' } },
+  const footer = h('div', { class: 'row', style: { width: '100%', justifyContent: 'flex-end', gap: '8px' } },
+    h('button', { class: 'btn soft', onclick: () => openExternal(PROJECT_REPO_URL) }, icon('github', 13), '开源项目'),
+    h('button', { class: 'btn soft', onclick: () => checkUpdate(true) }, icon('refresh', 13), '检查更新'),
     h('button', { class: 'btn soft', onclick: () => bridge.call('shell.openUrl', { url: 'https://jrsoftware.org/isinfo.php' }) }, icon('external', 13), 'Inno Setup 官网'),
     h('button', { class: 'btn primary', onclick: () => api.close() }, '好的')
   );

@@ -9,6 +9,7 @@ D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\core.js
 D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\schema.js
 D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\simple.js
 D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\ui.js
+D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\update.js
 D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\views.js
 D:\Code---Project\Inno Setup安装向导\dist\.publish-new\wwwroot\js\views2.js
 D:\Code---Project\Inno Setup安装向导\dist\.publish-new\Resources\InnoSetup\Default.isl

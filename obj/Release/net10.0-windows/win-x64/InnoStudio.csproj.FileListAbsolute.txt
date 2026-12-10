@@ -326,3 +326,5 @@ D:\Code---Project\Inno Setup安装向导\src\InnoStudio\obj\Release\net10.0-wind
 D:\Code---Project\Inno Setup安装向导\src\InnoStudio\obj\Release\net10.0-windows\win-x64\InnoStudio.genruntimeconfig.cache
 D:\Code---Project\Inno Setup安装向导\src\InnoStudio\obj\Release\net10.0-windows\win-x64\ref\InnoStudio.dll
 D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Release\net10.0-windows\win-x64\wwwroot\js\simple.js
+D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Release\net10.0-windows\win-x64\wwwroot\js\update.js
+D:\Code---Project\Inno Setup安装向导\src\InnoStudio\obj\Release\net10.0-windows\win-x64\InnoStudio.sourcelink.json

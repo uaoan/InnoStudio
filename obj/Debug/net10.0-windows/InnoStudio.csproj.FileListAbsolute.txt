@@ -109,3 +109,5 @@ D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Debug\net10.0-window
 D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Debug\net10.0-windows\wwwroot\js\views2.js
 D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Debug\net10.0-windows\Resources\InnoSetup\version.txt
 D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Debug\net10.0-windows\wwwroot\js\simple.js
+D:\Code---Project\Inno Setup安装向导\src\InnoStudio\bin\Debug\net10.0-windows\wwwroot\js\update.js
+D:\Code---Project\Inno Setup安装向导\src\InnoStudio\obj\Debug\net10.0-windows\InnoStudio.sourcelink.json

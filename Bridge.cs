@@ -65,7 +65,7 @@ public sealed class Bridge
             var s = SettingsStore.Get();
             return new
             {
-                version = "1.0.0",
+                version = AppVersion(),
                 name = "InnoStudio 安装包工作室",
                 baseDir = AppPaths.BaseDir,
                 dataDir = AppPaths.DataRoot,
@@ -83,6 +83,21 @@ public sealed class Bridge
         };
 
         _handlers["app.openData"] = _ => { FileApi.Open(AppPaths.DataRoot); return null; };
+        _handlers["clip.setText"] = d =>
+        {
+            var text = GetString(d, "text");
+            if (string.IsNullOrEmpty(text)) return false;
+            if (_host.InvokeRequired)
+            {
+                _host.Invoke(new Action(() => System.Windows.Forms.Clipboard.SetText(text)));
+            }
+            else
+            {
+                System.Windows.Forms.Clipboard.SetText(text);
+            }
+            return true;
+        };
+        _handlers["update.check"] = d => UpdateService.Check(GetString(d, "url"));
         _handlers["shell.openUrl"] = d =>
         {
             var url = GetString(d, "url");
@@ -200,6 +215,23 @@ public sealed class Bridge
         if (data.ValueKind != JsonValueKind.Object) return "";
         if (!data.TryGetProperty(name, out var v)) return "";
         return v.ValueKind == JsonValueKind.String ? v.GetString() ?? "" : v.ToString();
+    }
+
+    /// <summary>程序版本取自程序集，避免与 csproj 里的版本号不同步。</summary>
+    private static string AppVersion()
+    {
+        var asm = System.Reflection.Assembly.GetExecutingAssembly();
+        var info = asm.GetCustomAttributes(typeof(System.Reflection.AssemblyInformationalVersionAttribute), false)
+            .OfType<System.Reflection.AssemblyInformationalVersionAttribute>()
+            .FirstOrDefault()?.InformationalVersion;
+        if (!string.IsNullOrWhiteSpace(info))
+        {
+            var v = info.Split('+')[0].Trim();
+            if (v.Length > 0) return v;
+        }
+        var ver = asm.GetName().Version;
+        if (ver == null) return "1.0.0";
+        return $"{ver.Major}.{ver.Minor}.{Math.Max(ver.Build, 0)}";
     }
 
     private static T Deserialize<T>(JsonElement element)

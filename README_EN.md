@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="src/InnoStudio/image/ScreenShot_2026-12-10_135255_553.png" alt="InnoStudio overview" width="920">
+  <img src="/image/ScreenShot_2026-12-10_135255_553.png" alt="InnoStudio overview" width="920">
 </p>
 
 ## Overview
@@ -44,21 +44,21 @@ It turns `[Setup]`, `[Files]`, `[Icons]`, `[Run]`, `[Registry]` and other Inno S
 
 <table>
   <tr>
-    <td width="50%"><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135220_995.png" alt="Basic information" width="100%"><br><sub>Basic information and app metadata</sub></td>
-    <td width="50%"><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135313_791.png" alt="Files and directories" width="100%"><br><sub>Files and directories: folders, wildcards and flags</sub></td>
+    <td width="50%"><img src="/image/ScreenShot_2026-12-10_135220_995.png" alt="Basic information" width="100%"><br><sub>Basic information and app metadata</sub></td>
+    <td width="50%"><img src="/image/ScreenShot_2026-12-10_135313_791.png" alt="Files and directories" width="100%"><br><sub>Files and directories: folders, wildcards and flags</sub></td>
   </tr>
   <tr>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135320_385.png" alt="Icons and shortcuts" width="100%"><br><sub>Icons, shortcuts and uninstall entries</sub></td>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135342_509.png" alt="Build history" width="100%"><br><sub>Build history and artifacts</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135320_385.png" alt="Icons and shortcuts" width="100%"><br><sub>Icons, shortcuts and uninstall entries</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135342_509.png" alt="Build history" width="100%"><br><sub>Build history and artifacts</sub></td>
   </tr>
   <tr>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135326_838.png" alt="Registry and INI" width="100%"><br><sub>Registry and INI configuration</sub></td>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135331_022.png" alt="Run and uninstall" width="100%"><br><sub>Post-install launch and uninstall commands</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135326_838.png" alt="Registry and INI" width="100%"><br><sub>Registry and INI configuration</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135331_022.png" alt="Run and uninstall" width="100%"><br><sub>Post-install launch and uninstall commands</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="src/InnoStudio/image/ScreenShot_2026-12-10_135403_682.png" alt="Live build log" width="920"><br>
+  <img src="/image/ScreenShot_2026-12-10_135403_682.png" alt="Live build log" width="920"><br>
   <sub>Live build log, script preview and artifact details</sub>
 </p>
 
@@ -154,11 +154,11 @@ If InnoStudio saves you time, you are welcome to buy the author a coffee. Donati
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="src/InnoStudio/image/alipay-pay.jpg" alt="Alipay QR code" width="260"><br>
+      <img src="/image/alipay-pay.jpg" alt="Alipay QR code" width="260"><br>
       <b>Alipay</b>
     </td>
     <td align="center" width="50%">
-      <img src="src/InnoStudio/image/wechat-pay.png" alt="WeChat Pay QR code" width="260"><br>
+      <img src="/image/wechat-pay.png" alt="WeChat Pay QR code" width="260"><br>
       <b>WeChat Pay</b>
     </td>
   </tr>

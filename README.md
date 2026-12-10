@@ -48,7 +48,7 @@
     <td width="50%"><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135313_791.png" alt="文件与目录" width="100%"><br><sub>文件与目录：文件夹、通配符与 Flags</sub></td>
   </tr>
   <tr>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135320_385.png" alt="图标与快捷方式" width="100%"><br><sub>图标、快捷方式与卸载入口</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135320_385.png" alt="图标与快捷方式" width="100%"><br><sub>图标、快捷方式与卸载入口</sub></td>
     <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135342_509.png" alt="构建历史" width="100%"><br><sub>构建历史与产物记录</sub></td>
   </tr>
   <tr>

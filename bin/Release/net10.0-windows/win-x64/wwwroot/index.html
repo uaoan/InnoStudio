@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>InnoStudio 安装包工作室</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="splash">
+    <div class="splash-inner">
+      <div class="splash-logo"><img src="assets/brand256.png" alt="" /></div>
+      <div class="splash-name">InnoStudio</div>
+      <div class="splash-sub">可视化安装包工作室</div>
+      <div class="splash-bar"><i></i></div>
+    </div>
+  </div>
+
+  <div id="app" hidden>
+    <header class="titlebar">
+      <div class="tb-brand" data-drag>
+        <div class="brand-mark"><img src="assets/brand256.png" alt="" /></div>
+        <div class="brand-text">
+          <b>InnoStudio</b>
+          <span>安装包工作室</span>
+        </div>
+      </div>
+      <nav class="menubar" id="menubar"></nav>
+      <div class="tb-flex" data-drag></div>
+      <div class="tb-badges">
+        <span class="tb-chip" id="tbCompiler">内置 Inno Setup</span>
+        <span class="tb-dot" id="tbDot"></span>
+      </div>
+      <div class="win-controls">
+        <button class="win-btn" data-win="min" title="最小化" aria-label="最小化">
+          <svg viewBox="0 0 12 12"><path d="M2 6h8" /></svg>
+        </button>
+        <button class="win-btn" data-win="max" title="最大化" aria-label="最大化">
+          <svg viewBox="0 0 12 12" class="ico-max"><rect x="2.2" y="2.2" width="7.6" height="7.6" rx="1" /></svg>
+          <svg viewBox="0 0 12 12" class="ico-restore"><rect x="2" y="3.4" width="6.6" height="6.4" rx="1" /><path d="M4.2 3.2V2.4a1 1 0 0 1 1-1h4.2a1 1 0 0 1 1 1v4.2a1 1 0 0 1-1 1H7.8" /></svg>
+        </button>
+        <button class="win-btn close" data-win="close" title="关闭" aria-label="关闭">
+          <svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" id="sidebar">
+        <div class="side-head">
+          <div class="side-title">
+            <span>项目库</span>
+            <span class="side-count" id="projCount">0</span>
+          </div>
+          <div class="side-actions">
+            <button class="btn primary block" id="btnNewProject">
+              <i data-icon="plus"></i><span>新建项目</span>
+            </button>
+            <button class="icon-btn soft" id="btnImportProject" title="导入项目或 .iss 脚本"><i data-icon="import"></i></button>
+          </div>
+          <div class="search-box">
+            <i data-icon="search"></i>
+            <input id="projSearch" type="text" placeholder="搜索项目、应用名或路径…" spellcheck="false" />
+            <button class="search-clear" id="projSearchClear" hidden><i data-icon="x"></i></button>
+          </div>
+        </div>
+        <div class="proj-list" id="projList"></div>
+        <div class="side-foot">
+          <button class="side-link" data-nav="history"><i data-icon="history"></i><span>构建历史</span></button>
+          <button class="side-link" data-nav="settings"><i data-icon="settings"></i><span>偏好设置</span></button>
+          <div class="side-version">v1.0.0 · 中文版</div>
+        </div>
+      </aside>
+
+      <main class="editor" id="editor">
+        <div class="editor-head" id="editorHead"></div>
+        <div class="editor-body" id="editorBody">
+          <nav class="section-rail" id="rail"></nav>
+          <section class="page-wrap" id="page"></section>
+          <aside class="preview" id="preview">
+            <div class="preview-head">
+              <div class="preview-title"><i data-icon="code"></i><span>脚本预览</span><b id="previewLines">0 行</b></div>
+              <div class="preview-actions">
+                <button class="icon-btn soft" id="btnCopyScript" title="复制脚本"><i data-icon="copy"></i></button>
+                <button class="icon-btn soft" id="btnRefreshScript" title="刷新"><i data-icon="refresh"></i></button>
+                <button class="icon-btn soft" id="btnClosePreview" title="收起"><i data-icon="chevron-right"></i></button>
+              </div>
+            </div>
+            <pre class="code-view" id="scriptView"><code></code></pre>
+            <div class="preview-foot">
+              <span class="dot success"></span><span id="previewState">实时同步</span>
+              <button class="link-btn" id="btnExportFromPreview">导出 .iss</button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="build-drawer" id="buildDrawer" hidden>
+          <div class="build-head">
+            <div class="build-title">
+              <span class="build-icon"><i data-icon="terminal"></i></span>
+              <div><b>构建控制台</b><span id="buildSub">等待编译</span></div>
+            </div>
+            <div class="build-head-actions">
+              <button class="btn ghost sm" id="btnBuildCancel" hidden>取消编译</button>
+              <button class="icon-btn soft" id="btnBuildFold" title="收起"><i data-icon="chevron-down"></i></button>
+            </div>
+          </div>
+          <div class="build-progress"><i id="buildProgressBar"></i></div>
+          <div class="build-log" id="buildLog"></div>
+          <div class="build-result" id="buildResult" hidden></div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="statusbar">
+      <div class="st-left">
+        <span class="st-item"><i data-icon="box"></i><span id="stCompiler">Inno Setup</span></span>
+        <span class="st-sep"></span>
+        <span class="st-item" id="stProject">未打开项目</span>
+      </div>
+      <div class="st-right">
+        <span class="st-item" id="stSave">—</span>
+        <span class="st-sep"></span>
+        <span class="st-item"><i data-icon="globe"></i><span>输出语言：简体中文</span></span>
+      </div>
+    </footer>
+
+    <div class="rz rz-l" data-edge="left"></div>
+    <div class="rz rz-r" data-edge="right"></div>
+    <div class="rz rz-t" data-edge="top"></div>
+    <div class="rz rz-b" data-edge="bottom"></div>
+    <div class="rz rz-tl" data-edge="topleft"></div>
+    <div class="rz rz-tr" data-edge="topright"></div>
+    <div class="rz rz-bl" data-edge="bottomleft"></div>
+    <div class="rz rz-br" data-edge="bottomright"></div>
+  </div>
+
+  <div id="menuRoot"></div>
+  <div id="selectRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toastRoot"></div>
+  <div id="tipRoot"></div>
+  <div id="ctxRoot"></div>
+
+  <script src="js/core.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/views2.js"></script>
+  <script src="js/simple.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

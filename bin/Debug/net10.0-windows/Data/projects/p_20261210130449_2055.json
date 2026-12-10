@@ -1,0 +1,86 @@
+{
+  "id": "p_20261210130449_2055",
+  "name": "优幕",
+  "createdAt": "2026-12-10T05:04:49",
+  "updatedAt": "2026-12-10T14:13:52",
+  "setup": {
+    "AppId": "{{064AAAB3-8598-4B01-BD01-6D033C26D6C2}",
+    "AppName": "优幕",
+    "AppPublisher": "",
+    "AppVersion": "1.0.0",
+    "ArchitecturesAllowed": "x86compatible x64compatible",
+    "ArchitecturesInstallIn64BitMode": "x64compatible",
+    "ChangesAssociations": "yes",
+    "ChangesEnvironment": "no",
+    "CloseApplications": "yes",
+    "Compression": "lzma2/ultra64",
+    "CreateUninstallRegKey": "yes",
+    "DefaultDirName": "{autopf}\\优幕",
+    "DefaultGroupName": "优幕",
+    "DisableDirPage": "auto",
+    "OutputBaseFilename": "优幕_安装包",
+    "PrivilegesRequired": "admin",
+    "RestartApplications": "no",
+    "ShowLanguageDialog": "auto",
+    "SolidCompression": "yes",
+    "UninstallDisplayIcon": "{app}\\App.exe",
+    "UninstallDisplayName": "优幕",
+    "Uninstallable": "yes",
+    "UsePreviousAppDir": "yes",
+    "UsePreviousGroup": "yes",
+    "WizardStyle": "modern"
+  },
+  "entries": {
+    "Components": [],
+    "CustomMessages": [],
+    "Dirs": [],
+    "Files": [
+      {
+        "DestDir": "{app}",
+        "Flags": "ignoreversion recursesubdirs createallsubdirs",
+        "Source": "D:\\Code---Project\\Android\\UYouMuPlayer\\dist\\优幕-1.0.6-Windows免安装版\\*"
+      }
+    ],
+    "INI": [],
+    "Icons": [
+      {
+        "Comment": "启动 优幕",
+        "Filename": "{app}\\优幕.exe",
+        "IconFilename": "{app}\\优幕.exe",
+        "Name": "{group}\\优幕",
+        "WorkingDir": "{app}"
+      },
+      {
+        "Comment": "启动 优幕",
+        "Filename": "{app}\\优幕.exe",
+        "IconFilename": "{app}\\优幕.exe",
+        "Name": "{autodesktop}\\优幕",
+        "WorkingDir": "{app}"
+      }
+    ],
+    "InstallDelete": [],
+    "Languages": [],
+    "Messages": [],
+    "Registry": [],
+    "Run": [
+      {
+        "Description": "运行 优幕",
+        "Filename": "{app}\\优幕.exe",
+        "Flags": "nowait postinstall skipifsilent",
+        "StatusMsg": "正在启动 优幕",
+        "WorkingDir": "{app}"
+      }
+    ],
+    "Tasks": [],
+    "Types": [],
+    "UninstallDelete": [],
+    "UninstallRun": []
+  },
+  "rawSections": [],
+  "code": "{ 这里可以编写 Pascal 脚本，实现安装前后的自定义逻辑。 }\n{ 示例：安装完成后打开官网 }\nprocedure InitializeWizard();\nbegin\n  { 可在此自定义向导页 }\nend;\n\nfunction InitializeSetup(): Boolean;\nbegin\n  Result := True;\nend;",
+  "sourcePath": "",
+  "notes": "",
+  "useExeIcon": false,
+  "exeIconSource": "",
+  "exeIconPath": ""
+}

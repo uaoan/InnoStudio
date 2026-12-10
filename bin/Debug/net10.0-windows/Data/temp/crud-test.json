@@ -1,0 +1,57 @@
+{
+  "id": "p_20261210115012_1782",
+  "name": "我的应用 副本",
+  "createdAt": "2026-12-10T11:50:12",
+  "updatedAt": "2026-12-10T11:50:12",
+  "setup": {
+    "AppId": "{{D8138BD7-474D-47DC-B639-B87E4E605FB4}",
+    "AppName": "我的应用",
+    "AppPublisher": "",
+    "AppVersion": "1.0.0",
+    "ArchitecturesAllowed": "x86compatible x64compatible",
+    "ArchitecturesInstallIn64BitMode": "x64compatible",
+    "ChangesAssociations": "yes",
+    "ChangesEnvironment": "no",
+    "CloseApplications": "yes",
+    "Compression": "lzma2/ultra64",
+    "CreateUninstallRegKey": "yes",
+    "DefaultDirName": "{autopf}\\我的应用",
+    "DefaultGroupName": "我的应用",
+    "OutputBaseFilename": "我的应用_安装包",
+    "PrivilegesRequired": "admin",
+    "RestartApplications": "no",
+    "ShowLanguageDialog": "auto",
+    "SolidCompression": "yes",
+    "UninstallDisplayIcon": "{app}\\App.exe",
+    "UninstallDisplayName": "我的应用",
+    "Uninstallable": "yes",
+    "UsePreviousAppDir": "yes",
+    "UsePreviousGroup": "yes"
+  },
+  "entries": {
+    "Components": [],
+    "CustomMessages": [],
+    "Dirs": [],
+    "Files": [],
+    "INI": [],
+    "Icons": [],
+    "InstallDelete": [],
+    "Languages": [
+      {
+        "MessagesFile": "compiler:Languages\\ChineseSimplified.isl",
+        "Name": "chinesesimplified"
+      }
+    ],
+    "Messages": [],
+    "Registry": [],
+    "Run": [],
+    "Tasks": [],
+    "Types": [],
+    "UninstallDelete": [],
+    "UninstallRun": []
+  },
+  "rawSections": [],
+  "code": "{ 这里可以编写 Pascal 脚本，实现安装前后的自定义逻辑。 }\n{ 示例：安装完成后打开官网 }\nprocedure InitializeWizard();\nbegin\n  { 可在此自定义向导页 }\nend;\n\nfunction InitializeSetup(): Boolean;\nbegin\n  Result := True;\nend;",
+  "sourcePath": "",
+  "notes": ""
+}

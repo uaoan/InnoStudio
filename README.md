@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="src/InnoStudio/image/ScreenShot_2026-12-10_135255_553.png" alt="InnoStudio 概览" width="920">
+  <img src="/image/ScreenShot_2026-12-10_135255_553.png" alt="InnoStudio 概览" width="920">
 </p>
 
 ## 项目简介
@@ -44,21 +44,21 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135220_995.png" alt="基础信息" width="100%"><br><sub>基础信息与应用元数据</sub></td>
-    <td width="50%"><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135313_791.png" alt="文件与目录" width="100%"><br><sub>文件与目录：文件夹、通配符与 Flags</sub></td>
+    <td width="50%"><img src="/image/ScreenShot_2026-12-10_135220_995.png" alt="基础信息" width="100%"><br><sub>基础信息与应用元数据</sub></td>
+    <td width="50%"><img src="/image/ScreenShot_2026-12-10_135313_791.png" alt="文件与目录" width="100%"><br><sub>文件与目录：文件夹、通配符与 Flags</sub></td>
   </tr>
   <tr>
     <td><img src="/image/ScreenShot_2026-12-10_135320_385.png" alt="图标与快捷方式" width="100%"><br><sub>图标、快捷方式与卸载入口</sub></td>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135342_509.png" alt="构建历史" width="100%"><br><sub>构建历史与产物记录</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135342_509.png" alt="构建历史" width="100%"><br><sub>构建历史与产物记录</sub></td>
   </tr>
   <tr>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135326_838.png" alt="注册表与 INI" width="100%"><br><sub>注册表与 INI 配置</sub></td>
-    <td><img src="src/InnoStudio/image/ScreenShot_2026-12-10_135331_022.png" alt="运行与卸载" width="100%"><br><sub>安装后运行与卸载命令</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135326_838.png" alt="注册表与 INI" width="100%"><br><sub>注册表与 INI 配置</sub></td>
+    <td><img src="/image/ScreenShot_2026-12-10_135331_022.png" alt="运行与卸载" width="100%"><br><sub>安装后运行与卸载命令</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="src/InnoStudio/image/ScreenShot_2026-12-10_135403_682.png" alt="实时构建日志" width="920"><br>
+  <img src="/image/ScreenShot_2026-12-10_135403_682.png" alt="实时构建日志" width="920"><br>
   <sub>实时构建日志、脚本预览与产物信息</sub>
 </p>
 
@@ -154,11 +154,11 @@ Inno Setup安装向导/
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="src/InnoStudio/image/alipay-pay.jpg" alt="支付宝收款码" width="260"><br>
+      <img src="/image/alipay-pay.jpg" alt="支付宝收款码" width="260"><br>
       <b>支付宝</b>
     </td>
     <td align="center" width="50%">
-      <img src="src/InnoStudio/image/wechat-pay.png" alt="微信收款码" width="260"><br>
+      <img src="/image/wechat-pay.png" alt="微信收款码" width="260"><br>
       <b>微信</b>
     </td>
   </tr>

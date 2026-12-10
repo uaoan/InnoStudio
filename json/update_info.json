@@ -1,0 +1,7 @@
+{
+    "update_title": "优幕播放器新版本更新",
+    "update_desc": "新增首页渲染缓存、视频源分类筛选、下载管理多选合并剧集下载，详情页与播放器增加剧集下载状态标识，支持本地视频优先播放、光线后台传输与实时进度展示；优化 Windows 鼠标悬停弹幕交互、自定义窗口拖拽与八方向缩放、原生文件管理器多选导入、高 DPI 适配，修复 Android 返回手势异常、蛋蛋兔验证码不显示、软管传输中断、已下载剧集重复加载网络视频、Windows 文件夹批量选择失效等问题。",
+    "version": "1.0.1",
+    "update_date": "2026-12-10",
+    "download_url": "https://github.com/xxx/uyoumuplayer/releases/tag/v1.2.0"
+}
